@@ -1,5 +1,3 @@
-// Builds dark.svg and light.svg from card.config.json, art/*.txt and live GitHub stats.
-// Usage: GITHUB_TOKEN=... node build.mjs   (no dependencies, Node 18+)
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const read = (p) => readFileSync(new URL(p, import.meta.url), 'utf8');
@@ -16,13 +14,12 @@ async function gql(query, variables) {
   return json.data;
 }
 
-// Public, non-fork repos only; only commits authored by the user are counted.
 async function getStats(login) {
   const { user } = await gql(`query($login:String!){ user(login:$login){ id createdAt
     repositories(first:100, ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false){ totalCount nodes{ name } } } }`, { login });
   const s = { createdAt: user.createdAt, repos: user.repositories.totalCount, commits: 0, added: 0, deleted: 0 };
   for (const repo of user.repositories.nodes) {
-    if (repo.name === login) continue; // skip this profile repo
+    if (repo.name === login) continue;
     let after = null, page;
     do {
       const { repository } = await gql(`query($login:String!,$name:String!,$id:ID!,$after:String){ repository(owner:$login,name:$name){
@@ -46,13 +43,12 @@ function uptime(from, now = new Date()) {
   return [unit(y, 'year'), unit(m, 'month'), unit(d, 'day')].join(', ');
 }
 
-const COLS = 62, CHAR = 8.4, LINE = 24;          // info panel grid
-const ART_CHAR = 4.15, ART_LINE = 8.3;           // portrait grid
+const COLS = 62, CHAR = 8.4, LINE = 24;
+const ART_CHAR = 4.15, ART_LINE = 8.3;
 const WIDTH = 985, INFO_X = 442;
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const n = (x) => x.toLocaleString('en-US');
 
-// A line is a list of [cssClass, text] parts. textLength pins it to the grid in any font.
 const text = (x, y, parts, char, cls = '') => {
   const len = parts.reduce((a, [, t]) => a + t.length, 0);
   return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${cls && ` class="${cls}"`} textLength="${(len * char).toFixed(1)}">` +
@@ -69,7 +65,6 @@ const rule = (label) => [['', label + ' '], ['d', '─'.repeat(COLS - label.leng
 const pair = (k1, v1, k2, v2) => [['d', '. '], ...field(k1, v1, 32), ['d', ' | '], ...field(k2, v2, COLS - 37)];
 
 function lines(s) {
-  // Age if a birthday (YYYY-MM-DD) is set, otherwise time since joining GitHub.
   const age = config.birthday ? uptime(config.birthday) : `${uptime(s.createdAt)} on GitHub`;
   const out = [rule(config.title)];
   config.sections.forEach((sec, i) => {
@@ -90,13 +85,15 @@ const themes = {
 
 function render(name, info) {
   const t = themes[name], art = read(`art/${name}.txt`).trimEnd().split('\n');
-  const height = Math.max(info.length * LINE, art.length * ART_LINE) + 36;
-  const artTop = (height - art.length * ART_LINE) / 2 + 8, infoTop = (height - info.length * LINE) / 2 + 15;
+  const artHeight = art.length * ART_LINE + 28;
+  const height = Math.max(info.length * LINE, artHeight) + 36;
+  const artTop = (height - artHeight) / 2 + 8, infoTop = (height - info.length * LINE) / 2 + 15;
   const artRows = art.map((l, i) => {
     const pad = l.length - l.trimStart().length;
     return l.trim() && text(14 + pad * ART_CHAR, artTop + i * ART_LINE, [['', l.trim().replace(/ /g, '\u00a0')]], ART_CHAR, 'a');
   }).filter(Boolean);
   const infoRows = info.map((l, i) => l && text(INFO_X, infoTop + i * LINE, l, CHAR)).filter(Boolean);
+  const caption = `<text x="${(14 + 50 * ART_CHAR).toFixed(1)}" y="${(artTop + artHeight - 10).toFixed(1)}" text-anchor="middle" class="k">${esc(config.caption)}</text>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${height.toFixed(0)}" viewBox="0 0 ${WIDTH} ${height.toFixed(0)}">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;fill:${t.fg};white-space:pre}
@@ -104,6 +101,7 @@ text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,mono
 </style>
 <rect width="100%" height="100%" rx="15" fill="${t.bg}"/>
 ${artRows.join('\n')}
+${caption}
 ${infoRows.join('\n')}
 </svg>
 `;
