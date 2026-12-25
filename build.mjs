@@ -84,16 +84,17 @@ const themes = {
 };
 
 function render(name, info) {
-  const t = themes[name], art = read(`art/${name}.txt`).trimEnd().split('\n');
-  const artHeight = art.length * ART_LINE + 28;
+  const t = themes[name], art = read(`art/${name}.txt`).trimEnd().split('\n'), caption = read('art/caption.txt').trimEnd().split('\n');
+  const artHeight = (art.length + caption.length) * ART_LINE + 12;
   const height = Math.max(info.length * LINE, artHeight) + 36;
   const artTop = (height - artHeight) / 2 + 8, infoTop = (height - info.length * LINE) / 2 + 15;
-  const artRows = art.map((l, i) => {
+  const block = (rows, x, top, cls) => rows.map((l, i) => {
     const pad = l.length - l.trimStart().length;
-    return l.trim() && text(14 + pad * ART_CHAR, artTop + i * ART_LINE, [['', l.trim().replace(/ /g, '\u00a0')]], ART_CHAR, 'a');
+    return l.trim() && text(x + pad * ART_CHAR, top + i * ART_LINE, [['', l.trim().replace(/ /g, '\u00a0')]], ART_CHAR, cls);
   }).filter(Boolean);
+  const captionX = 14 + (100 - Math.max(...caption.map((l) => l.length))) / 2 * ART_CHAR;
+  const artRows = [...block(art, 14, artTop, 'a'), ...block(caption, captionX, artTop + art.length * ART_LINE + 12, 'a k')];
   const infoRows = info.map((l, i) => l && text(INFO_X, infoTop + i * LINE, l, CHAR)).filter(Boolean);
-  const caption = `<text x="${(14 + 50 * ART_CHAR).toFixed(1)}" y="${(artTop + artHeight - 10).toFixed(1)}" text-anchor="middle" class="k">${esc(config.caption)}</text>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${height.toFixed(0)}" viewBox="0 0 ${WIDTH} ${height.toFixed(0)}">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;fill:${t.fg};white-space:pre}
@@ -101,7 +102,6 @@ text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,mono
 </style>
 <rect width="100%" height="100%" rx="15" fill="${t.bg}"/>
 ${artRows.join('\n')}
-${caption}
 ${infoRows.join('\n')}
 </svg>
 `;
