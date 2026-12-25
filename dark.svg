@@ -1,79 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="985" height="516" viewBox="0 0 985 516">
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="517" viewBox="0 0 985 517">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;fill:#c9d1d9;white-space:pre}
 .a{font-size:7.55px}.k{fill:#ffa657}.v{fill:#a5d6ff}.d{fill:#616e7f}.add{fill:#3fb950}.del{fill:#f85149}
 </style>
 <rect width="100%" height="100%" rx="15" fill="#161b22"/>
-<text x="175.9" y="37.7" class="a" textLength="45.7">.--'----...</text>
-<text x="146.8" y="46.0" class="a" textLength="103.8">-''``      . ``'"'''""^~~</text>
-<text x="138.5" y="54.3" class="a" textLength="128.7">-`                  ``  ``-,''-</text>
-<text x="130.2" y="62.6" class="a" textLength="149.4">-`            `..`   ..._'`--_'````-</text>
-<text x="117.8" y="70.9" class="a" textLength="170.2">-'`         .-'`        ``'-,"^~&lt;"- `  `-</text>
-<text x="109.5" y="79.3" class="a" textLength="186.8">''`         `''       ``` `'"_'``          `-</text>
-<text x="105.3" y="87.5" class="a" textLength="199.2">'            `         _.-``'.``              `,</text>
-<text x="101.2" y="95.8" class="a" textLength="207.5">:`                    ``                        `,</text>
-<text x="101.2" y="104.1" class="a" textLength="211.7">`                    _`____``    `.              `,</text>
-<text x="97.0" y="112.4" class="a" textLength="220.0">:                .__;aqm%8pmqqyyqqqZ[_     -`       :</text>
-<text x="97.0" y="120.8" class="a" textLength="220.0">:           ..&lt;\u5ujd9999%Rq%%%gQQggQgy-            `</text>
-<text x="97.0" y="129.1" class="a" textLength="224.1">,         .__;/||]jjSEjCSU%%%ggQB%BQQQb_      ``     :</text>
-<text x="97.0" y="137.3" class="a" textLength="224.1">-        `_==\||ujhhS5SEqqbR%gQgg%%gQgpL,`' `        :</text>
-<text x="97.0" y="145.7" class="a" textLength="224.1">`        `^\?||}]3555j5SEE9d%%%%%%%%gQ%[~``'``       '</text>
-<text x="97.0" y="153.9" class="a" textLength="224.1">`         :&gt;\\?|]][3]3[[35EEqqqq%%%%%%%k_`  `        `</text>
-<text x="97.0" y="162.3" class="a" textLength="224.1">`         `^!/|]]j[}|??|]jqq%g%g%%gg%ggg[_`          -</text>
-<text x="97.0" y="170.6" class="a" textLength="224.1">,         :~\ujqpj[s||sjqggg@@@ggg%%D%%Qggy_         -</text>
-<text x="101.2" y="178.8" class="a" textLength="220.0">`      `-^|s3U%%pys|jq%gQ@@@&amp;%9RR%%R9%%Q@@gL        :</text>
-<text x="101.2" y="187.2" class="a" textLength="220.0">:       ``"?uq%g%Dy[35PPT"""```__`_"*hR%Q@@K`     __/</text>
-<text x="105.3" y="195.4" class="a" textLength="224.1">.    `______'*T75hqgjyyy+~^^*P%&amp;gWysc99%QQR`   _g@@@My</text>
-<text x="105.3" y="203.8" class="a" textLength="224.1">:    ^*"""*=    "jg@@@&amp;C___  __y/]%%%%%%%%%_ _g@@@@@U$</text>
-<text x="105.3" y="212.1" class="a" textLength="224.1">:      _  *.    `]%QQ&amp;qP*"7+._ebjdQ&amp;g%%%%RdL)Q@@M@@RjE</text>
-<text x="109.5" y="220.3" class="a" textLength="220.0">.    `___:`    :]9%gg%[\;;cuqgggg%%%%R999ES9gQgg%M&amp;$"</text>
-<text x="109.5" y="228.7" class="a" textLength="215.8">:    `^*"'     `?q%Qggqpjjh%Q&amp;&amp;M%%%ppp6UU5jq@@M*_q&amp;*</text>
-<text x="109.5" y="237.0" class="a" textLength="211.7">'    `--`       )R%%%%Qg%p9529%%ggg%%b9EE5jq@*_yg%L</text>
-<text x="113.6" y="245.3" class="a" textLength="203.4">:  `''`       `]RR9P9%@g%Ry[jy%%Q%B%qbEj5SQggg@@C</text>
-<text x="117.8" y="253.6" class="a" textLength="195.1">. ````       _qggpj[]Q%RRqqp%%%%%%9%EE539Q@@@R"</text>
-<text x="117.8" y="261.9" class="a" textLength="186.8">"   `-___ ```3Q@QbPRqg%99%%%%%%%%%q%6S[j9%R|'</text>
-<text x="121.9" y="270.1" class="a" textLength="174.3">`   -\qP~`" `T%QgRbd%%6ydgggg%%%%%%pE[j9%L</text>
-<text x="121.9" y="278.5" class="a" textLength="174.3">,   `*T"`   _qp9Q%RE5E99q%QQgg%%%%%REj5E9r</text>
-<text x="121.9" y="286.8" class="a" textLength="174.3">:    ```    ]@P"%%9hqEpEU%%QQg%%%R%%65jEj!</text>
-<text x="126.1" y="295.1" class="a" textLength="170.2">`    __`__=?TsuZPP9mgR96%%gQB%%%d%%bEjE[:</text>
-<text x="126.1" y="303.4" class="a" textLength="166.0">,   _pP""`  -___;c](_][*7%g%%%%%%%%ES96[</text>
-<text x="130.2" y="311.7" class="a" textLength="166.0">.  !*` `_uyyoPP9%%gggBbuq%%%%%R%%pESqRL,</text>
-<text x="130.2" y="319.9" class="a" textLength="166.0">:   `  '?77*""""7P%%gQ%%%%%Rq%qR9EjqBEL;</text>
-<text x="134.4" y="328.3" class="a" textLength="166.0">\`        ._;cccJjd0B%%Rq%RREP5jqg%%5/q_</text>
-<text x="138.5" y="336.6" class="a" textLength="166.0">^_     .;]ayqqqppd%%R9p69P5]jqq%%%h[\@g/</text>
-<text x="146.8" y="344.9" class="a" textLength="161.9">~.   )9Rp99%%%R996Ehhjqqpq%%%RRE[\g@@g'</text>
-<text x="151.0" y="353.2" class="a" textLength="166.0">",  *59R5s35555j55qqq%%%dR%R9E7]g@@@@  '</text>
-<text x="159.3" y="361.4" class="a" textLength="166.0">`  ``'\uyyhyjp6qdb9hhEPh9E7]g@@@@@K   `-</text>
-<text x="155.1" y="369.8" class="a" textLength="178.5">:     ~a%%%Rb9h99PE{3{J3f*]g@@@@@@@`     `-</text>
-<text x="155.1" y="378.1" class="a" textLength="190.9">:     \9%%%pEEj9h5{7*""]q@@@@@@@@@"        `-.</text>
-<text x="146.8" y="386.4" class="a" textLength="207.5">.-`     "5%gg%ESSnT*"`_g@@@@@@@@@@B`            `-</text>
-<text x="134.4" y="394.7" class="a" textLength="236.6">-'`   'L`   "%ggRP*"``_q@@@@@@@@@@@@P`                '-.</text>
-<text x="105.3" y="403.0" class="a" textLength="278.1">.--'``        *g_  '3PT"` _ug@@@@@@@@@@@@@P                     `'-</text>
-<text x="88.7" y="411.3" class="a" textLength="303.0">-'`               `3@L     _=uq%@@@@@@@@@@@@@*                         `-</text>
-<text x="68.0" y="419.6" class="a" textLength="336.2">.-'`                    ~P"' `;/|]jqg@@@@@@@@@@@R`                            `-.</text>
-<text x="59.7" y="427.9" class="a" textLength="369.4">-`                             *Qggg@@@@@@@@@@@@@P                                  `''-.</text>
-<text x="47.2" y="436.2" class="a" textLength="215.8">.'`                                %@@@@@@@@@@@@@@@P</text>
-<text x="38.9" y="444.5" class="a" textLength="220.0">-'                                    %@@@@@@@@@@@@@C</text>
-<text x="34.8" y="452.8" class="a" textLength="220.0">:                                       %@@@@@@@@@@@C</text>
-<text x="30.6" y="461.1" class="a" textLength="220.0">:                                     _`  3@@@@@@@@@*</text>
-<text x="26.5" y="469.4" class="a" textLength="220.0">:                                    _ejs.  3@@@@@@@*</text>
-<text x="26.5" y="477.7" class="a" textLength="215.8">`                                   )C~@g[.  ?@@@@&amp;"</text>
-<text x="22.3" y="486.0" class="a" textLength="215.8">:                                    ` `%gE_   "Q@B`</text>
-<text x="22.3" y="494.3" class="a" textLength="211.7">`                                       `%["  ;~"f`</text>
-<text x="442.0" y="33.0" textLength="520.8">abdulelah@alsalamah <tspan class="d">──────────────────────────────────────────</tspan></text>
-<text x="442.0" y="57.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">OS</tspan>:<tspan class="d"> ................................. </tspan><tspan class="v">Windows 11, Linux Mint</tspan></text>
-<text x="442.0" y="81.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Uptime</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">1 year, 11 months, 26 days on GitHub</tspan></text>
-<text x="442.0" y="105.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Host</tspan>:<tspan class="d"> ............................. </tspan><tspan class="v">Prince Sultan University</tspan></text>
-<text x="442.0" y="129.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Kernel</tspan>:<tspan class="d"> ....................... </tspan><tspan class="v">Software Engineering Student</tspan></text>
-<text x="442.0" y="177.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Languages.Code</tspan>:<tspan class="d"> .. </tspan><tspan class="v">TypeScript, JavaScript, Python, Java, SQL</tspan></text>
-<text x="442.0" y="201.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Languages.Markup</tspan>:<tspan class="d"> ................................ </tspan><tspan class="v">HTML, CSS</tspan></text>
-<text x="442.0" y="225.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Languages.Real</tspan>:<tspan class="d"> ............................ </tspan><tspan class="v">Arabic, English</tspan></text>
-<text x="442.0" y="273.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Hobbies.Software</tspan>:<tspan class="d"> ....... </tspan><tspan class="v">Building Web Apps, Rust Apps, LLMs</tspan></text>
-<text x="442.0" y="297.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Hobbies.Gaming</tspan>:<tspan class="d"> ........ </tspan><tspan class="v">Dark Souls, BioShock, Elder Scrolls</tspan></text>
-<text x="442.0" y="345.0" textLength="520.8">- Contact <tspan class="d">────────────────────────────────────────────────────</tspan></text>
-<text x="442.0" y="369.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Website</tspan>:<tspan class="d"> ............................ </tspan><tspan class="v">abdulelah-alsalamah.sa</tspan></text>
-<text x="442.0" y="393.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Email</tspan>:<tspan class="d"> ......................... </tspan><tspan class="v">Abdulelah-Hamad@outlook.com</tspan></text>
-<text x="442.0" y="441.0" textLength="520.8">- GitHub Stats <tspan class="d">───────────────────────────────────────────────</tspan></text>
-<text x="442.0" y="465.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Repos</tspan>:<tspan class="d"> ....................... </tspan><tspan class="v">5</tspan><tspan class="d"> | </tspan><tspan class="k">Commits</tspan>:<tspan class="d"> ............ </tspan><tspan class="v">200</tspan></text>
-<text x="442.0" y="489.0" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Lines of Code</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">34,892</tspan> ( <tspan class="add">50,338++</tspan>, <tspan class="del">15,446--</tspan> )</text>
+<text x="175.9" y="34.3" class="a" textLength="45.7">.--'----...</text>
+<text x="146.8" y="42.6" class="a" textLength="103.8">-''``      . ``'"'''""^~~</text>
+<text x="138.5" y="50.9" class="a" textLength="128.7">-`                  ``  ``-,''-</text>
+<text x="130.2" y="59.2" class="a" textLength="149.4">-`            `..`   ..._'`--_'````-</text>
+<text x="117.8" y="67.5" class="a" textLength="170.2">-'`         .-'`        ``'-,"^~&lt;"- `  `-</text>
+<text x="109.5" y="75.8" class="a" textLength="186.8">''`         `''       ``` `'"_'``          `-</text>
+<text x="105.3" y="84.1" class="a" textLength="199.2">'            `         _.-``'.``              `,</text>
+<text x="101.2" y="92.4" class="a" textLength="207.5">:`                    ``                        `,</text>
+<text x="101.2" y="100.7" class="a" textLength="211.7">`                    _`____``    `.              `,</text>
+<text x="97.0" y="109.0" class="a" textLength="220.0">:                .__;aqm%8pmqqyyqqqZ[_     -`       :</text>
+<text x="97.0" y="117.3" class="a" textLength="220.0">:           ..&lt;\u5ujd9999%Rq%%%gQQggQgy-            `</text>
+<text x="97.0" y="125.6" class="a" textLength="224.1">,         .__;/||]jjSEjCSU%%%ggQB%BQQQb_      ``     :</text>
+<text x="97.0" y="133.9" class="a" textLength="224.1">-        `_==\||ujhhS5SEqqbR%gQgg%%gQgpL,`' `        :</text>
+<text x="97.0" y="142.2" class="a" textLength="224.1">`        `^\?||}]3555j5SEE9d%%%%%%%%gQ%[~``'``       '</text>
+<text x="97.0" y="150.5" class="a" textLength="224.1">`         :&gt;\\?|]][3]3[[35EEqqqq%%%%%%%k_`  `        `</text>
+<text x="97.0" y="158.8" class="a" textLength="224.1">`         `^!/|]]j[}|??|]jqq%g%g%%gg%ggg[_`          -</text>
+<text x="97.0" y="167.1" class="a" textLength="224.1">,         :~\ujqpj[s||sjqggg@@@ggg%%D%%Qggy_         -</text>
+<text x="101.2" y="175.4" class="a" textLength="220.0">`      `-^|s3U%%pys|jq%gQ@@@&amp;%9RR%%R9%%Q@@gL        :</text>
+<text x="101.2" y="183.7" class="a" textLength="220.0">:       ``"?uq%g%Dy[35PPT"""```__`_"*hR%Q@@K`     __/</text>
+<text x="105.3" y="192.0" class="a" textLength="224.1">.    `______'*T75hqgjyyy+~^^*P%&amp;gWysc99%QQR`   _g@@@My</text>
+<text x="105.3" y="200.3" class="a" textLength="224.1">:    ^*"""*=    "jg@@@&amp;C___  __y/]%%%%%%%%%_ _g@@@@@U$</text>
+<text x="105.3" y="208.6" class="a" textLength="224.1">:      _  *.    `]%QQ&amp;qP*"7+._ebjdQ&amp;g%%%%RdL)Q@@M@@RjE</text>
+<text x="109.5" y="216.9" class="a" textLength="220.0">.    `___:`    :]9%gg%[\;;cuqgggg%%%%R999ES9gQgg%M&amp;$"</text>
+<text x="109.5" y="225.2" class="a" textLength="215.8">:    `^*"'     `?q%Qggqpjjh%Q&amp;&amp;M%%%ppp6UU5jq@@M*_q&amp;*</text>
+<text x="109.5" y="233.5" class="a" textLength="211.7">'    `--`       )R%%%%Qg%p9529%%ggg%%b9EE5jq@*_yg%L</text>
+<text x="113.6" y="241.8" class="a" textLength="203.4">:  `''`       `]RR9P9%@g%Ry[jy%%Q%B%qbEj5SQggg@@C</text>
+<text x="117.8" y="250.1" class="a" textLength="195.1">. ````       _qggpj[]Q%RRqqp%%%%%%9%EE539Q@@@R"</text>
+<text x="117.8" y="258.4" class="a" textLength="186.8">"   `-___ ```3Q@QbPRqg%99%%%%%%%%%q%6S[j9%R|'</text>
+<text x="121.9" y="266.7" class="a" textLength="174.3">`   -\qP~`" `T%QgRbd%%6ydgggg%%%%%%pE[j9%L</text>
+<text x="121.9" y="275.0" class="a" textLength="174.3">,   `*T"`   _qp9Q%RE5E99q%QQgg%%%%%REj5E9r</text>
+<text x="121.9" y="283.3" class="a" textLength="174.3">:    ```    ]@P"%%9hqEpEU%%QQg%%%R%%65jEj!</text>
+<text x="126.1" y="291.6" class="a" textLength="170.2">`    __`__=?TsuZPP9mgR96%%gQB%%%d%%bEjE[:</text>
+<text x="126.1" y="299.9" class="a" textLength="166.0">,   _pP""`  -___;c](_][*7%g%%%%%%%%ES96[</text>
+<text x="130.2" y="308.2" class="a" textLength="166.0">.  !*` `_uyyoPP9%%gggBbuq%%%%%R%%pESqRL,</text>
+<text x="130.2" y="316.5" class="a" textLength="166.0">:   `  '?77*""""7P%%gQ%%%%%Rq%qR9EjqBEL;</text>
+<text x="134.4" y="324.8" class="a" textLength="166.0">\`        ._;cccJjd0B%%Rq%RREP5jqg%%5/q_</text>
+<text x="138.5" y="333.1" class="a" textLength="166.0">^_     .;]ayqqqppd%%R9p69P5]jqq%%%h[\@g/</text>
+<text x="146.8" y="341.4" class="a" textLength="161.9">~.   )9Rp99%%%R996Ehhjqqpq%%%RRE[\g@@g'</text>
+<text x="151.0" y="349.7" class="a" textLength="166.0">",  *59R5s35555j55qqq%%%dR%R9E7]g@@@@  '</text>
+<text x="159.3" y="358.0" class="a" textLength="166.0">`  ``'\uyyhyjp6qdb9hhEPh9E7]g@@@@@K   `-</text>
+<text x="155.1" y="366.3" class="a" textLength="178.5">:     ~a%%%Rb9h99PE{3{J3f*]g@@@@@@@`     `-</text>
+<text x="155.1" y="374.6" class="a" textLength="190.9">:     \9%%%pEEj9h5{7*""]q@@@@@@@@@"        `-.</text>
+<text x="146.8" y="382.9" class="a" textLength="207.5">.-`     "5%gg%ESSnT*"`_g@@@@@@@@@@B`            `-</text>
+<text x="134.4" y="391.2" class="a" textLength="236.6">-'`   'L`   "%ggRP*"``_q@@@@@@@@@@@@P`                '-.</text>
+<text x="105.3" y="399.5" class="a" textLength="278.1">.--'``        *g_  '3PT"` _ug@@@@@@@@@@@@@P                     `'-</text>
+<text x="88.7" y="407.8" class="a" textLength="303.0">-'`               `3@L     _=uq%@@@@@@@@@@@@@*                         `-</text>
+<text x="68.0" y="416.1" class="a" textLength="336.2">.-'`                    ~P"' `;/|]jqg@@@@@@@@@@@R`                            `-.</text>
+<text x="59.7" y="424.4" class="a" textLength="369.4">-`                             *Qggg@@@@@@@@@@@@@P                                  `''-.</text>
+<text x="47.2" y="432.7" class="a" textLength="215.8">.'`                                %@@@@@@@@@@@@@@@P</text>
+<text x="38.9" y="441.0" class="a" textLength="220.0">-'                                    %@@@@@@@@@@@@@C</text>
+<text x="34.8" y="449.3" class="a" textLength="220.0">:                                       %@@@@@@@@@@@C</text>
+<text x="30.6" y="457.6" class="a" textLength="220.0">:                                     _`  3@@@@@@@@@*</text>
+<text x="26.5" y="465.9" class="a" textLength="220.0">:                                    _ejs.  3@@@@@@@*</text>
+<text x="26.5" y="474.2" class="a" textLength="215.8">`                                   )C~@g[.  ?@@@@&amp;"</text>
+<text x="22.3" y="482.5" class="a" textLength="215.8">:                                    ` `%gE_   "Q@B`</text>
+<text x="22.3" y="490.8" class="a" textLength="211.7">`                                       `%["  ;~"f`</text>
+<text x="14.0" y="499.1" class="a" textLength="95.5">Damn Fine Cup Of Coffee</text>
+<text x="442.0" y="33.7" textLength="520.8">abdulelah@alsalamah <tspan class="d">──────────────────────────────────────────</tspan></text>
+<text x="442.0" y="57.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">OS</tspan>:<tspan class="d"> ................................. </tspan><tspan class="v">Windows 11, Linux Mint</tspan></text>
+<text x="442.0" y="81.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Uptime</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">1 year, 11 months, 26 days on GitHub</tspan></text>
+<text x="442.0" y="105.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Host</tspan>:<tspan class="d"> ............................. </tspan><tspan class="v">Prince Sultan University</tspan></text>
+<text x="442.0" y="129.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Kernel</tspan>:<tspan class="d"> ....................... </tspan><tspan class="v">Software Engineering Student</tspan></text>
+<text x="442.0" y="177.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Languages.Code</tspan>:<tspan class="d"> .. </tspan><tspan class="v">TypeScript, JavaScript, Python, Java, SQL</tspan></text>
+<text x="442.0" y="201.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Languages.Markup</tspan>:<tspan class="d"> ................................ </tspan><tspan class="v">HTML, CSS</tspan></text>
+<text x="442.0" y="225.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Languages.Real</tspan>:<tspan class="d"> ............................ </tspan><tspan class="v">Arabic, English</tspan></text>
+<text x="442.0" y="273.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Hobbies.Software</tspan>:<tspan class="d"> ....... </tspan><tspan class="v">Building Web Apps, Rust Apps, LLMs</tspan></text>
+<text x="442.0" y="297.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Hobbies.Gaming</tspan>:<tspan class="d"> ........ </tspan><tspan class="v">Dark Souls, BioShock, Elder Scrolls</tspan></text>
+<text x="442.0" y="345.7" textLength="520.8">- Contact <tspan class="d">────────────────────────────────────────────────────</tspan></text>
+<text x="442.0" y="369.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Website</tspan>:<tspan class="d"> ............................ </tspan><tspan class="v">abdulelah-alsalamah.sa</tspan></text>
+<text x="442.0" y="393.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Email</tspan>:<tspan class="d"> ......................... </tspan><tspan class="v">Abdulelah-Hamad@outlook.com</tspan></text>
+<text x="442.0" y="441.7" textLength="520.8">- GitHub Stats <tspan class="d">───────────────────────────────────────────────</tspan></text>
+<text x="442.0" y="465.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Repos</tspan>:<tspan class="d"> ....................... </tspan><tspan class="v">5</tspan><tspan class="d"> | </tspan><tspan class="k">Commits</tspan>:<tspan class="d"> ............ </tspan><tspan class="v">200</tspan></text>
+<text x="442.0" y="489.7" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Lines of Code</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">34,892</tspan> ( <tspan class="add">50,338++</tspan>, <tspan class="del">15,446--</tspan> )</text>
 </svg>
