@@ -1,0 +1,26 @@
+{
+  "user": "AbdulelahHA",
+  "birthday": null,
+  "title": "abdulelah@alsalamah",
+  "sections": [
+    { "rows": [
+      ["OS", "Windows 11, Linux Mint"],
+      ["Uptime", "{uptime}"],
+      ["Host", "Prince Sultan University"],
+      ["Kernel", "Software Engineering Student"]
+    ]},
+    { "rows": [
+      ["Languages.Code", "TypeScript, JavaScript, Python, Java, SQL"],
+      ["Languages.Markup", "HTML, CSS"],
+      ["Languages.Real", "Arabic, English"]
+    ]},
+    { "rows": [
+      ["Hobbies.Software", "Building Web Apps, Rust Apps, LLMs"],
+      ["Hobbies.Gaming", "Dark Souls, BioShock, Elder Scrolls"]
+    ]},
+    { "heading": "Contact", "rows": [
+      ["Website", "abdulelah-alsalamah.sa"],
+      ["Email", "Abdulelah-Hamad@outlook.com"]
+    ]}
+  ]
+}
