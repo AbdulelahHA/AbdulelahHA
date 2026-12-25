@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="563" viewBox="0 0 985 563">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;fill:#c9d1d9;white-space:pre}
-.a{font-size:7.55px}.k{fill:#ffa657}.v{fill:#a5d6ff}.d{fill:#616e7f}.add{fill:#3fb950}.del{fill:#f85149}
+.a{font-size:7.55px}.c{fill:#39e75f;stroke:#39e75f;stroke-width:.3px}.k{fill:#ffa657}.v{fill:#a5d6ff}.d{fill:#616e7f}.add{fill:#3fb950}.del{fill:#f85149}
 </style>
 <rect width="100%" height="100%" rx="15" fill="#161b22"/>
 <text x="175.9" y="34.3" class="a" textLength="45.7">.--'----...</text>
@@ -60,11 +60,11 @@ text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,mono
 <text x="26.5" y="474.2" class="a" textLength="215.8">`                                   )C~@g[.  ?@@@@&amp;"</text>
 <text x="22.3" y="482.5" class="a" textLength="215.8">:                                    ` `%gE_   "Q@B`</text>
 <text x="22.3" y="490.8" class="a" textLength="211.7">`                                       `%["  ;~"f`</text>
-<text x="32.7" y="511.1" class="a k" textLength="348.6">___                    ___ _             ___             ___   __    ___      __  __</text>
-<text x="28.5" y="519.4" class="a k" textLength="386.0">|   \ __ _ _ __  _ _   | __(_)_ _  ___   / __|  _ _ __   / _ \ / _|  / __|___ / _|/ _|___ ___</text>
-<text x="28.5" y="527.7" class="a k" textLength="390.1">| |) / _` | '  \| ' \  | _|| | ' \/ -_) | (_| || | '_ \ | (_) |  _| | (__/ _ \  _|  _/ -_) -_)</text>
-<text x="28.5" y="536.0" class="a k" textLength="390.1">|___/\__,_|_|_|_|_||_| |_| |_|_||_\___|  \___\_,_| .__/  \___/|_|    \___\___/_| |_| \___\___|</text>
-<text x="231.9" y="544.3" class="a k" textLength="12.5">|_|</text>
+<text x="32.7" y="511.1" class="a c" textLength="348.6">___                    ___ _             ___             ___   __    ___      __  __</text>
+<text x="28.5" y="519.4" class="a c" textLength="386.0">|   \ __ _ _ __  _ _   | __(_)_ _  ___   / __|  _ _ __   / _ \ / _|  / __|___ / _|/ _|___ ___</text>
+<text x="28.5" y="527.7" class="a c" textLength="390.1">| |) / _` | '  \| ' \  | _|| | ' \/ -_) | (_| || | '_ \ | (_) |  _| | (__/ _ \  _|  _/ -_) -_)</text>
+<text x="28.5" y="536.0" class="a c" textLength="390.1">|___/\__,_|_|_|_|_||_| |_| |_|_||_\___|  \___\_,_| .__/  \___/|_|    \___\___/_| |_| \___\___|</text>
+<text x="231.9" y="544.3" class="a c" textLength="12.5">|_|</text>
 <text x="442.0" y="56.3" textLength="520.8">abdulelah@alsalamah <tspan class="d">──────────────────────────────────────────</tspan></text>
 <text x="442.0" y="80.3" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">OS</tspan>:<tspan class="d"> ................................. </tspan><tspan class="v">Windows 11, Linux Mint</tspan></text>
 <text x="442.0" y="104.3" textLength="520.8"><tspan class="d">. </tspan><tspan class="k">Uptime</tspan>:<tspan class="d"> ............... </tspan><tspan class="v">1 year, 11 months, 26 days on GitHub</tspan></text>

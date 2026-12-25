@@ -79,8 +79,8 @@ function lines(s) {
 }
 
 const themes = {
-  dark: { bg: '#161b22', fg: '#c9d1d9', k: '#ffa657', v: '#a5d6ff', d: '#616e7f', add: '#3fb950', del: '#f85149' },
-  light: { bg: '#f6f8fa', fg: '#24292f', k: '#953800', v: '#0a3069', d: '#8c959f', add: '#1a7f37', del: '#cf222e' },
+  dark: { bg: '#161b22', fg: '#c9d1d9', k: '#ffa657', v: '#a5d6ff', d: '#616e7f', cap: '#39e75f', add: '#3fb950', del: '#f85149' },
+  light: { bg: '#f6f8fa', fg: '#24292f', k: '#953800', v: '#0a3069', d: '#8c959f', cap: '#11802f', add: '#1a7f37', del: '#cf222e' },
 };
 
 function render(name, info) {
@@ -93,12 +93,12 @@ function render(name, info) {
     return l.trim() && text(x + pad * ART_CHAR, top + i * ART_LINE, [['', l.trim().replace(/ /g, '\u00a0')]], ART_CHAR, cls);
   }).filter(Boolean);
   const captionX = 14 + (100 - Math.max(...caption.map((l) => l.length))) / 2 * ART_CHAR;
-  const artRows = [...block(art, 14, artTop, 'a'), ...block(caption, captionX, artTop + art.length * ART_LINE + 12, 'a k')];
+  const artRows = [...block(art, 14, artTop, 'a'), ...block(caption, captionX, artTop + art.length * ART_LINE + 12, 'a c')];
   const infoRows = info.map((l, i) => l && text(INFO_X, infoTop + i * LINE, l, CHAR)).filter(Boolean);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${height.toFixed(0)}" viewBox="0 0 ${WIDTH} ${height.toFixed(0)}">
 <style>
 text{font:14px ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",Menlo,monospace;fill:${t.fg};white-space:pre}
-.a{font-size:7.55px}.k{fill:${t.k}}.v{fill:${t.v}}.d{fill:${t.d}}.add{fill:${t.add}}.del{fill:${t.del}}
+.a{font-size:7.55px}.c{fill:${t.cap};stroke:${t.cap};stroke-width:.3px}.k{fill:${t.k}}.v{fill:${t.v}}.d{fill:${t.d}}.add{fill:${t.add}}.del{fill:${t.del}}
 </style>
 <rect width="100%" height="100%" rx="15" fill="${t.bg}"/>
 ${artRows.join('\n')}
